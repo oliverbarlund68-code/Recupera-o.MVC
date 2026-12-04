@@ -1,0 +1,7 @@
+br/edu/iftm/lermais/controller/ConsultaController.class
+br/edu/iftm/lermais/controller/LermaisController.class
+br/edu/iftm/lermais/LermaisApplication.class
+br/edu/iftm/lermais/repository/AutorRepository.class
+br/edu/iftm/lermais/model/Autor.class
+br/edu/iftm/lermais/model/Livro.class
+br/edu/iftm/lermais/repository/LivroRepository.class
